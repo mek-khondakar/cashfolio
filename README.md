@@ -4,6 +4,12 @@ A responsive accounting and cashflow application developed by MD. Emran Khondaka
 
 **[Open the live demo](https://mek-khondakar.github.io/Emran-portfolio/apps/chayer-mor/)** · [View portfolio](https://mek-khondakar.github.io/Emran-portfolio/#projects)
 
+## Desktop preview
+
+![Desktop screenshot of the live Chayer Mor application](docs/desktop-preview.jpg)
+
+*Captured from the live site in a desktop browser. Finance demos use empty sample records.*
+
 ## Features
 - Daily sales, expenses and profit overview
 - Partner investments and refunds
